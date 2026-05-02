@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="card_stroke_default">#E0E0E0</color>
+    <color name="card_stroke_pressed">#E91E63</color>
+
+
+    <!-- Brand Emerald Green -->
+    <color name="emerald_primary">#059669</color>
+    <color name="emerald_dark">#065F46</color>
+    <color name="emerald_secondary">#10B981</color>
+    <color name="emerald_accent">#34D399</color>
+
+    <!-- Common -->
+    <color name="background">#F5F5F5</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+</resources>
+

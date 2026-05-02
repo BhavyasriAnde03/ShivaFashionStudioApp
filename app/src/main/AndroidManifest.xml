@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ✅ ADD THIS -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:usesCleartextTraffic="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ShivaFashionStudio"
+        android:forceDarkAllowed="false">
+
+        <activity android:name=".ContactLocation" android:exported="false" />
+        <activity android:name=".PlaceOrderEnquiry" android:exported="false" />
+        <activity android:name=".TailoringServices" android:exported="false" />
+        <activity android:name=".DressMaterials" android:exported="false" />
+        <activity android:name=".SareesList" android:exported="false" />
+        <activity android:name=".MaggamList" android:exported="false" />
+        <activity android:name=".Home" android:exported="false" />
+
+        <activity android:name=".SplashActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" />
+        <activity android:name=".SareeDetailActivity" android:exported="false"/>
+
+    </application>
+i
+</manifest>

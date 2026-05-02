@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F6F6">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="vertical"
+        android:background="@color/emerald_primary">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="25dp">
+            <ImageView
+                android:id="@+id/maggamback"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_back"
+                app:tint="#FFFFFF" />
+            <!-- Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/maggam_blouses"
+                android:paddingStart="12dp"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/preminum_embroidery_designs"
+            android:paddingStart="40dp"
+            android:textSize="16sp"
+            android:textColor="#EDE7F6"
+            android:layout_marginTop="4dp"/>
+
+        <!-- FILTER CHIPS -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/all_designs"
+                    android:textColor="@color/emerald_primary"
+                    app:chipBackgroundColor="@android:color/white"
+                    app:chipCornerRadius="16dp"
+                    app:chipStrokeWidth="0dp"
+                    app:chipStrokeColor="@android:color/transparent"
+                    android:layout_marginEnd="8dp"/>
+
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipBridal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bridal"
+                    android:textColor="#FFFFFF"
+                    app:chipBackgroundColor="#34D399"
+                    app:chipCornerRadius="16dp"
+                    app:chipStrokeWidth="0dp"
+                    app:chipStrokeColor="@android:color/transparent"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipSimple"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/simple"
+                    android:textColor="#FFFFFF"
+                    app:chipBackgroundColor="#34D399"
+                    app:chipCornerRadius="16dp"
+                    app:chipStrokeWidth="0dp"
+                    app:chipStrokeColor="@android:color/transparent"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHeavy"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/heavy_work"
+                    app:chipCornerRadius="16dp"
+                    app:chipStrokeWidth="0dp"
+                    app:chipStrokeColor="@android:color/transparent"
+                    android:textColor="#FFFFFF"
+                    app:chipBackgroundColor="#34D399"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <!-- PRODUCT GRID -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDesigns"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:spanCount="2"/>
+</LinearLayout>

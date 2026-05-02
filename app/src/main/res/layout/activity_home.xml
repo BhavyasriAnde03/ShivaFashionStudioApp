@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:paddingBottom="40dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:padding="16dp"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/homelogo"/>
+        </LinearLayout>
+
+        <!-- ACTION BUTTONS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCall"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="@string/call_now"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="8dp"
+                app:backgroundTint="#10B981"
+                app:icon="@drawable/ic_call"
+                app:iconTint="#FFFFFF"
+                app:iconPadding="8dp"
+                app:iconGravity="textStart"
+                app:cornerRadius="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWhatsapp"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="@string/whats_app"
+                android:textColor="#FFFFFF"
+                app:backgroundTint="#10B981"
+                app:icon="@drawable/ic_whatsapp"
+                app:iconTint="#FFFFFF"
+                app:iconPadding="8dp"
+                app:iconGravity="textStart"
+                app:cornerRadius="12dp"/>
+        </LinearLayout>
+
+        <!-- SERVICES TITLE -->
+        <TextView
+            android:text="@string/our_services"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:textColor="#000000"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <!-- ✅ FIXED RECYCLER VIEW -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+        <!-- PRIMARY BUTTON -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEnquiry"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_margin="16dp"
+            android:text="@string/place_order_enquiry"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#10B981" />
+
+        <!-- SECONDARY BUTTON -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnContact"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_margin="16dp"
+            android:text="@string/contact_and_location"
+            app:strokeWidth="1dp"
+            app:strokeColor="#CCCCCC"
+            app:backgroundTint="#FFFFFF"
+            android:textColor="#000000" />
+
+    </LinearLayout>
+
+</ScrollView>

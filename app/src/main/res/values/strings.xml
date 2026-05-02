@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">Shiva Fashion Studio</string>
+    <string name="tradition">Where Tradition Meets Modernity</string>
+    <string name="visit">Visit us or get in touch</string>
+    <string name="con_loc">Contact and Location</string>
+    <string name="directions">Directions</string>
+    <string name="our_loc">Our Location</string>
+    <string name="real_loc">NO NH214A, Cheukupalli HO Arumbaka 522309</string>
+    <string name="google_maps">Open in Google Maps</string>
+
+    <string name="call_us">Call Us</string>
+    <string name="instant_support">Instant Support</string>
+    <string name="whats_app">WhatsApp</string>
+    <string name="quick_chat">Quick Chat</string>
+    <string name="contact_details">Contact Details</string>
+    <string name="working_hours">Working Hours</string>
+    <string name="mon_sat">Monday - Saturday : 10:00 AM - 8:00 PM</string>
+    <string name="sun">Sunday : 11:00 AM - 6:00 PMs</string>
+    <string name="public_holidays">Public Holidays : Closed</string>
+
+    <string name="visit_our_shop"> visit our shop</string>
+    <string name="consultation">• Consultation for all services\n• View our design catalogue\n• Parking available nearby</string>
+    <string name="face_book">Facebook</string>
+    <string name="instagram">Instagram</string>
+    <string name="place_your_order_now">Place Your Order Now</string>
+    <string name="dress_materials">Dress Materials</string>
+    <string name="premimum_collections">Premium Collections</string>
+    <string name="popular">Popular</string>
+    <string name="price_low_high">Price Low to High</string>
+
+
+
+
+    <string name="kurti_salwar_custom_materials"> Kurti, Salwar Custom Materials</string>
+    <string name="tailoring_services">Tailoring Services</string>
+    <string name="blouses_stitching_alterations">Blouse Stitching  Alterations</string>
+    <string name="place_order_enquiry">Place Order / Enquiry</string>
+    <string name="contact_and_location">Contact Location</string>
+    <string name="preminum_embroidery_designs">Premium Embroidery Designs</string>
+    <string name="all_designs">All Designs</string>
+    <string name="bridal">Bridal</string>
+    <string name="simple">Simple</string>
+
+    <string name="new_arrivals"> New Arrivals</string>
+    <string name="what_included">Whats Included?</string>
+    <string name="top_fabric">✔ Top fabric (2.5 meters)\n✔ Bottom fabric (2.5 meters)\n✔ Dupatta (2.25 meters)\n✔ Unstitched materia</string>
+    <string name="call_now">Call Now</string>
+    <string name="our_services">Our Services</string>
+    <string name="maggam_blouses">Maggam Work Blouses</string>
+    <string name="bridal_simple_heavy_work">Bridal,Simple  Heavy Work</string>
+    <string name="sarees">Sarees</string>
+    <string name="silk_cotton_designer_sarees">Silk, Cotton Designer Sarees</string>
+
+
+
+    <string name="heavy_work"> Heavy Work</string>
+
+    <string name="your_enquiry_will_be_sent_via_whatsapp">
+    1. Your enquiry will be sent via WhatsApp\n
+    2. Our team will review your requirements\n
+    3. We will contact you within 24 hours\n
+    4. Discuss details, pricing and delivery
+</string>
+
+
+
+
+
+
+
+    <string name="your_name">Your Name *</string>
+    <string name="enter_your_full_name">Enter your full name</string>
+    <string name="phn_number">Phone Number *</string>
+    <string name="enter_your_phone_number">Enter your phone number</string>
+    <string name="enter_ten_digit_mobile_number">Enter 10 digit mobile number</string>
+    <string name="category">Category *</string>
+    <string name="your_requirement">Your Requirement *</string>
+
+    <string name="describe_your_requirement"> Describe your requirement in detail...</string>
+    <string name="include_details">Include details like design preference, color, budget, delivery date, etc.</string>
+    <string name="send_enquiry_via_whatsapp">Send Enquiry via WhatsApp</string>
+    <string name="or_contact_us_directly">Or contact us directly:</string>
+    <string name="what_happens_next">What Happens Next?</string>
+
+    <string name="sarees_collections">Sarees Collection</string>
+    <string name="search_sarees">Search sarees...</string>
+    <string name="all">All</string>
+
+
+    <string name="silk"> Silk</string>
+    <string name="cotton">Cotton</string>
+    <string name="designer">Designer</string>
+    <string name="below_5000">Below ₹5000</string>
+    <string name="maggam_sarees_dresses_tailoring">Maggam • Sarees • Dresses • Tailoring</string>
+    <string name="expert_tailors">Expert Tailors</string>
+    <string name="on_time_delivery">On-Time Delivery</string>
+    <string name="perfect_fitting">Perfect Fitting</string>
+    <string name="quality_work">Quality Work</string>
+
+
+
+    <string name="how_it_works"> How It Works</string>
+    <string name="visit_our_shop_measurements_taken">1. Visit Our Shop\n2. Measurements Taken\n3. Stitching and Fitting\n4. Delivery</string>
+    <string name="Special_offers">Special Offers</string>
+    <string name="ten_off_on_bulk_orders_free_alteration_rush_service">• 10% OFF on bulk orders\n• Free alteration available\n• Rush service available</string>
+    <string name="book_apponitment_via_whatsapp">Book Appointment via WhatsApp</string>
+    <string name="cotton_dress_materials">Cotton Dress Material</string>
+    <string name="pure_cotton_2_pieces">Pure Cotton\n2 Pieces</string>
+    <string name="view_details">View Details</string>
+    <string name="bridal_maggam_blouses">Bridal Maggam Blouse</string>
+
+    <string name="enquiry">Enquiry</string>
+    <string name="kanchipuram_silk_saree">Kanchipuram Silk Saree</string>
+    <string name="pure_silk">Pure Silk</string>
+    <string name="red_gold">• Red + Gold</string>
+    <string name="blouse_stitching">Blouse Stitching</string>
+    <string name="custom_blouse_stitching_with_perfect_fitting">Custom blouse stitching with perfect fitting</string>
+    <string name="book_service">Book Service</string>
+
+
+</resources>
